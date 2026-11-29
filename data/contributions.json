@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-29",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "nodejs/undici",
+      "number": 6210,
+      "title": "docs: remove duplicated word in EventSourceStream comment",
+      "url": "https://github.com/nodejs/undici/pull/6210",
+      "merged_at": "2026-11-28T15:12:51Z"
+    },
     {
       "repository": "foundry-rs/book",
       "number": 2200,

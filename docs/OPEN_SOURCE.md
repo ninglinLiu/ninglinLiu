@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**242 merged pull requests across 80 upstream repositories.**
+**243 merged pull requests across 81 upstream repositories.**
 
-Updated: 2026-11-28. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-11-29. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -455,6 +455,12 @@ Updated: 2026-11-28. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#2242 — docs: remove duplicated word in MemoryMaxStreamBytes comment](https://github.com/nats-io/nats.go/pull/2242) | 2026-11-15 |
+
+## nodejs/undici · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#6210 — docs: remove duplicated word in EventSourceStream comment](https://github.com/nodejs/undici/pull/6210) | 2026-11-28 |
 
 ## pion/mediadevices · 1 merged
 
