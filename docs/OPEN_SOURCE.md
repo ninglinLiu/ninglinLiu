@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**243 merged pull requests across 81 upstream repositories.**
+**253 merged pull requests across 83 upstream repositories.**
 
-Updated: 2026-11-30. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-02. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -149,6 +149,20 @@ Updated: 2026-11-30. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | [#285 — fix(explorers): don't panic on a cache TTL that overflows](https://github.com/foundry-rs/foundry-core/pull/285) | 2026-10-27 |
 | [#274 — fix(compilers): store cached remappings root-relative](https://github.com/foundry-rs/foundry-core/pull/274) | 2026-10-26 |
 | [#275 — chore(deps): bump crypto-bigint to 0.7.10 for RUSTSEC-2026-0387](https://github.com/foundry-rs/foundry-core/pull/275) | 2026-10-26 |
+
+## microsoft/agent-framework · 9 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#10352 — .NET: docs: remove duplicated words in comments](https://github.com/microsoft/agent-framework/pull/10352) | 2026-11-16 |
+| [#10108 — .NET: docs: fix dont typos in ChatCompletions comments](https://github.com/microsoft/agent-framework/pull/10108) | 2026-11-05 |
+| [#10070 — docs: fix spelling typos in decision records](https://github.com/microsoft/agent-framework/pull/10070) | 2026-11-04 |
+| [#9873 — .NET: fall back when a restored agent mode is no longer configured](https://github.com/microsoft/agent-framework/pull/9873) | 2026-11-02 |
+| [#9781 — Python: use FOUNDRY_* settings in the red teaming sample README](https://github.com/microsoft/agent-framework/pull/9781) | 2026-11-02 |
+| [#9758 — Python: use FOUNDRY_* settings in the ChatKit integration sample README](https://github.com/microsoft/agent-framework/pull/9758) | 2026-11-02 |
+| [#9740 — Python: use FOUNDRY_MODEL in the Content Understanding DevUI sample READMEs](https://github.com/microsoft/agent-framework/pull/9740) | 2026-11-02 |
+| [#9859 — Python: include Anthropic cache tokens in input_token_count](https://github.com/microsoft/agent-framework/pull/9859) | 2026-11-02 |
+| [#9741 — Python: use AZURE_OPENAI_EMBEDDING_MODEL in the Foundry memory sample README](https://github.com/microsoft/agent-framework/pull/9741) | 2026-10-27 |
 
 ## 567-labs/instructor · 7 merged
 
@@ -461,6 +475,12 @@ Updated: 2026-11-30. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#6210 — docs: remove duplicated word in EventSourceStream comment](https://github.com/nodejs/undici/pull/6210) | 2026-11-28 |
+
+## onsi/ginkgo · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1692 — docs: fix typo in GinkgoT drop-in replacement comment](https://github.com/onsi/ginkgo/pull/1692) | 2026-12-01 |
 
 ## pion/mediadevices · 1 merged
 
