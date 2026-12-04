@@ -1,20 +1,10 @@
 {
-  "updated_at": "2026-12-02",
+  "updated_at": "2026-12-04",
   "calendar_source": [
     "https://api.github.com/graphql",
     "https://github.com/ninglinLiu?tab=overview"
   ],
   "calendar": [
-    {
-      "date": "2025-12-03",
-      "level": 0,
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-05",
       "level": 1,
@@ -1829,6 +1819,16 @@
       "date": "2026-12-02",
       "level": 1,
       "count": 3
+    },
+    {
+      "date": "2026-12-03",
+      "level": 1,
+      "count": 4
+    },
+    {
+      "date": "2026-12-04",
+      "level": 0,
+      "count": 0
     }
   ],
   "language_scope": "GitHub language bytes in owned, public, non-fork repositories, including archived repositories.",
@@ -2605,7 +2605,7 @@
         {
           "name": "JavaScript",
           "color": "#f1e05a",
-          "bytes": 7731
+          "bytes": 9596
         },
         {
           "name": "Shell",
@@ -2715,7 +2715,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 2800142,
+      "bytes": 2802007,
       "color": "#f1e05a"
     },
     {
