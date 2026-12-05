@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "calendar_source": [
     "https://api.github.com/graphql",
     "https://github.com/ninglinLiu?tab=overview"
   ],
   "calendar": [
-    {
-      "date": "2025-12-05",
-      "level": 1,
-      "count": 5
-    },
     {
       "date": "2025-12-06",
       "level": 0,
@@ -1718,7 +1713,7 @@
     {
       "date": "2026-11-12",
       "level": 2,
-      "count": 39
+      "count": 38
     },
     {
       "date": "2026-11-13",
@@ -1827,8 +1822,13 @@
     },
     {
       "date": "2026-12-04",
-      "level": 0,
-      "count": 0
+      "level": 1,
+      "count": 4
+    },
+    {
+      "date": "2026-12-05",
+      "level": 1,
+      "count": 2
     }
   ],
   "language_scope": "GitHub language bytes in owned, public, non-fork repositories, including archived repositories.",
@@ -1937,6 +1937,11 @@
           "bytes": 216
         }
       ]
+    },
+    {
+      "name": "ninglinLiu/at-the-stop-line-demo",
+      "archived": false,
+      "languages": []
     },
     {
       "name": "ninglinLiu/awsome-alpha-radar-crypto-intelligence",
@@ -2598,14 +2603,14 @@
       "archived": false,
       "languages": [
         {
+          "name": "JavaScript",
+          "color": "#f1e05a",
+          "bytes": 18737
+        },
+        {
           "name": "Rust",
           "color": "#dea584",
           "bytes": 13699
-        },
-        {
-          "name": "JavaScript",
-          "color": "#f1e05a",
-          "bytes": 9596
         },
         {
           "name": "Shell",
@@ -2715,7 +2720,7 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 2802007,
+      "bytes": 2811148,
       "color": "#f1e05a"
     },
     {

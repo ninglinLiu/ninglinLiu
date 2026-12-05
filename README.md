@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/plates/masthead-m.svg">
-  <img src="assets/plates/masthead.svg" width="100%" alt="Yu Liu（ninglin liu）· 刘羽 — AI engineer, full-stack builder and open-source contributor. 1,000+ omniAI registered users, 253 merged upstream PRs across 83 repositories.">
+  <img src="assets/plates/masthead.svg" width="100%" alt="Yu Liu（ninglin liu）· 刘羽 — AI engineer, full-stack builder and open-source contributor. 1,000+ omniAI registered users, 254 merged upstream PRs across 84 repositories.">
 </picture>
 
 <p align="center">
@@ -45,7 +45,7 @@ I build **AI agents, full-stack products, creative developer tools and on-chain 
 <a href="docs/OPEN_SOURCE.md">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/plates/upstream-m.svg">
-  <img src="assets/plates/upstream.svg" width="100%" alt="Open-source contribution atlas: 253 merged PRs in 83 upstream repositories. Features, fixes, tests, refactors and documentation.">
+  <img src="assets/plates/upstream.svg" width="100%" alt="Open-source contribution atlas: 254 merged PRs in 84 upstream repositories. Features, fixes, tests, refactors and documentation.">
 </picture>
 </a>
 
@@ -66,7 +66,7 @@ I build **AI agents, full-stack products, creative developer tools and on-chain 
 
 **[Browse every merged contribution →](docs/OPEN_SOURCE.md)** &nbsp; **[Live GitHub activity →](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)**
 
-<sub>Snapshot: 2026-12-04 · merged PRs authored by ninglinLiu · own repositories excluded.</sub>
+<sub>Snapshot: 2026-12-05 · merged PRs authored by ninglinLiu · own repositories excluded.</sub>
 
 ---
 

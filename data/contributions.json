@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-05",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "google/adk-go",
+      "number": 1997,
+      "title": "fix(anthropicmodel): keep only latest thinking when merging assistant turns",
+      "url": "https://github.com/google/adk-go/pull/1997",
+      "merged_at": "2026-12-04T14:56:50Z"
+    },
     {
       "repository": "onsi/ginkgo",
       "number": 1692,

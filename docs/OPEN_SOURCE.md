@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**253 merged pull requests across 83 upstream repositories.**
+**254 merged pull requests across 84 upstream repositories.**
 
-Updated: 2026-12-04. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-05. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -427,6 +427,12 @@ Updated: 2026-12-04. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#1855 — docs: remove duplicated word in infile comment](https://github.com/go-sql-driver/mysql/pull/1855) | 2026-11-15 |
+
+## google/adk-go · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1997 — fix(anthropicmodel): keep only latest thinking when merging assistant turns](https://github.com/google/adk-go/pull/1997) | 2026-12-04 |
 
 ## highlightjs/highlight.js · 1 merged
 
