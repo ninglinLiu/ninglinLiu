@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**254 merged pull requests across 84 upstream repositories.**
+**255 merged pull requests across 85 upstream repositories.**
 
-Updated: 2026-12-07. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-08. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -457,6 +457,12 @@ Updated: 2026-12-07. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#4220 — docs: fix typo in demo comment](https://github.com/markedjs/marked/pull/4220) | 2026-11-11 |
+
+## microsoft/onnxruntime · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#33532 — fix: scope tpause_spin_delay_cycles to the _tpause branch](https://github.com/microsoft/onnxruntime/pull/33532) | 2026-10-22 |
 
 ## microsoft/semantic-kernel · 1 merged
 

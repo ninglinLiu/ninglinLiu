@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "calendar_source": [
     "https://api.github.com/graphql",
     "https://github.com/ninglinLiu?tab=overview"
   ],
   "calendar": [
-    {
-      "date": "2025-12-08",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-09",
       "level": 0,
@@ -1598,12 +1593,12 @@
     {
       "date": "2026-10-22",
       "level": 1,
-      "count": 22
+      "count": 23
     },
     {
       "date": "2026-10-23",
       "level": 2,
-      "count": 33
+      "count": 34
     },
     {
       "date": "2026-10-24",
@@ -1613,7 +1608,7 @@
     {
       "date": "2026-10-25",
       "level": 4,
-      "count": 85
+      "count": 86
     },
     {
       "date": "2026-10-26",
@@ -1668,7 +1663,7 @@
     {
       "date": "2026-11-05",
       "level": 1,
-      "count": 13
+      "count": 14
     },
     {
       "date": "2026-11-06",
@@ -1829,6 +1824,11 @@
       "date": "2026-12-07",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2026-12-08",
+      "level": 1,
+      "count": 1
     }
   ],
   "language_scope": "GitHub language bytes in owned, public, non-fork repositories, including archived repositories.",

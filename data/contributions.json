@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-07",
+  "updated_at": "2026-12-08",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
     {
@@ -1730,6 +1730,13 @@
       "title": "docs: close Sphinx inline literal in private_global_prefix docstring",
       "url": "https://github.com/CrossGL/crosstl/pull/2751",
       "merged_at": "2026-10-23T16:28:51Z"
+    },
+    {
+      "repository": "microsoft/onnxruntime",
+      "number": 33532,
+      "title": "fix: scope tpause_spin_delay_cycles to the _tpause branch",
+      "url": "https://github.com/microsoft/onnxruntime/pull/33532",
+      "merged_at": "2026-10-22T20:24:01Z"
     },
     {
       "repository": "browser-use/browser-use",
