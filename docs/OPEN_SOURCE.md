@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**255 merged pull requests across 85 upstream repositories.**
+**256 merged pull requests across 86 upstream repositories.**
 
-Updated: 2026-12-09. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-10. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -637,6 +637,12 @@ Updated: 2026-12-09. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#37267 — Docs: Fix seperator typo and duplicated words](https://github.com/storybookjs/storybook/pull/37267) | 2026-11-09 |
+
+## strands-agents/harness-sdk · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#5669 — fix(bedrock): strip blank keys from toolUse.input before Converse replay](https://github.com/strands-agents/harness-sdk/pull/5669) | 2026-12-09 |
 
 ## supabase/supabase-js · 1 merged
 

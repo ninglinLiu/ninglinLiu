@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-09",
+  "updated_at": "2026-12-10",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "strands-agents/harness-sdk",
+      "number": 5669,
+      "title": "fix(bedrock): strip blank keys from toolUse.input before Converse replay",
+      "url": "https://github.com/strands-agents/harness-sdk/pull/5669",
+      "merged_at": "2026-12-09T16:17:43Z"
+    },
     {
       "repository": "google/adk-go",
       "number": 1997,
