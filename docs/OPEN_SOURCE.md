@@ -1,6 +1,6 @@
 # Open-source contributions
 
-**256 merged pull requests across 86 upstream repositories.**
+**258 merged pull requests across 87 upstream repositories.**
 
 Updated: 2026-12-16. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
@@ -264,6 +264,13 @@ Updated: 2026-12-16. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 |---|---|
 | [#1722 — tests: fix typo in extension name (non_existant → non_existent)](https://github.com/Python-Markdown/markdown/pull/1722) | 2026-11-24 |
 | [#1709 — docs: fix typos in comments and documentation](https://github.com/Python-Markdown/markdown/pull/1709) | 2026-11-16 |
+
+## alloy-rs/docs · 2 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#199 — docs: fix dead Foundry, docs.rs, execution-apis and ethers-rs links](https://github.com/alloy-rs/docs/pull/199) | 2026-12-16 |
+| [#200 — docs: remove duplicated word in static vs dynamic ABI guide](https://github.com/alloy-rs/docs/pull/200) | 2026-12-16 |
 
 ## apache/iceberg-rust · 2 merged
 

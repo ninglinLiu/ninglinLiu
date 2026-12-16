@@ -1,6 +1,6 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/plates/masthead-m.svg">
-  <img src="assets/plates/masthead.svg" width="100%" alt="Yu Liu（ninglin liu）· 刘羽 — AI engineer, full-stack builder and open-source contributor. 1,000+ omniAI registered users, 256 merged upstream PRs across 86 repositories.">
+  <img src="assets/plates/masthead.svg" width="100%" alt="Yu Liu（ninglin liu）· 刘羽 — AI engineer, full-stack builder and open-source contributor. 1,000+ omniAI registered users, 258 merged upstream PRs across 87 repositories.">
 </picture>
 
 <p align="center">
@@ -45,7 +45,7 @@ I build **AI agents, full-stack products, creative developer tools and on-chain 
 <a href="docs/OPEN_SOURCE.md">
 <picture>
   <source media="(max-width: 600px)" srcset="assets/plates/upstream-m.svg">
-  <img src="assets/plates/upstream.svg" width="100%" alt="Open-source contribution atlas: 256 merged PRs in 86 upstream repositories. Features, fixes, tests, refactors and documentation.">
+  <img src="assets/plates/upstream.svg" width="100%" alt="Open-source contribution atlas: 258 merged PRs in 87 upstream repositories. Features, fixes, tests, refactors and documentation.">
 </picture>
 </a>
 

@@ -3,6 +3,20 @@
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
     {
+      "repository": "alloy-rs/docs",
+      "number": 199,
+      "title": "docs: fix dead Foundry, docs.rs, execution-apis and ethers-rs links",
+      "url": "https://github.com/alloy-rs/docs/pull/199",
+      "merged_at": "2026-12-16T08:37:27Z"
+    },
+    {
+      "repository": "alloy-rs/docs",
+      "number": 200,
+      "title": "docs: remove duplicated word in static vs dynamic ABI guide",
+      "url": "https://github.com/alloy-rs/docs/pull/200",
+      "merged_at": "2026-12-16T08:36:20Z"
+    },
+    {
       "repository": "strands-agents/harness-sdk",
       "number": 5669,
       "title": "fix(bedrock): strip blank keys from toolUse.input before Converse replay",
