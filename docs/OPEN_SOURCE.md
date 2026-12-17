@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**258 merged pull requests across 87 upstream repositories.**
+**259 merged pull requests across 88 upstream repositories.**
 
-Updated: 2026-12-16. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-17. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -626,6 +626,12 @@ Updated: 2026-12-16. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#2816 — docs: remove duplicated word in fake-timers docs](https://github.com/sinonjs/sinon/pull/2816) | 2026-11-20 |
+
+## sirupsen/logrus · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1618 — Fix "unexecpted" typo in test error message](https://github.com/sirupsen/logrus/pull/1618) | 2026-12-16 |
 
 ## socketio/socket.io · 1 merged
 
