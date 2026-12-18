@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**259 merged pull requests across 88 upstream repositories.**
+**260 merged pull requests across 89 upstream repositories.**
 
-Updated: 2026-12-17. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-18. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -410,6 +410,12 @@ Updated: 2026-12-17. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#5387 — docs: remove duplicated words in sqlite comment and custom_arrays example](https://github.com/diesel-rs/diesel/pull/5387) | 2026-11-16 |
+
+## ethereum/go-ethereum · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#36417 — eth/fetcher: clean up blob fetches after partial and empty deliveries](https://github.com/ethereum/go-ethereum/pull/36417) | 2026-12-17 |
 
 ## express-rate-limit/express-rate-limit · 1 merged
 

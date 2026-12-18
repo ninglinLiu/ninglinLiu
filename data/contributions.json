@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-17",
+  "updated_at": "2026-12-18",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "ethereum/go-ethereum",
+      "number": 36417,
+      "title": "eth/fetcher: clean up blob fetches after partial and empty deliveries",
+      "url": "https://github.com/ethereum/go-ethereum/pull/36417",
+      "merged_at": "2026-12-17T20:13:20Z"
+    },
     {
       "repository": "sirupsen/logrus",
       "number": 1618,
