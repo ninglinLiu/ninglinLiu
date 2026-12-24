@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**260 merged pull requests across 89 upstream repositories.**
+**261 merged pull requests across 89 upstream repositories.**
 
-Updated: 2026-12-23. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-24. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -251,6 +251,14 @@ Updated: 2026-12-23. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | [#11915 — fix(arrow-avro): keep nulls when reading strings as Utf8View](https://github.com/apache/arrow-rs/pull/11915) | 2026-10-26 |
 | [#11906 — fix(arrow-data): extend Interval(DayTime) as IntervalDayTime in MutableArrayData](https://github.com/apache/arrow-rs/pull/11906) | 2026-10-26 |
 
+## apache/iceberg-rust · 3 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#3530 — fix(rest): send spec-id 0 in create_table when the partition spec has none](https://github.com/apache/iceberg-rust/pull/3530) | 2026-12-23 |
+| [#3553 — chore(release): check crate LICENSE/NOTICE files in verify_rc.sh](https://github.com/apache/iceberg-rust/pull/3553) | 2026-10-27 |
+| [#3528 — chore(dev): fold the crate LICENSE/NOTICE check into licenses.py](https://github.com/apache/iceberg-rust/pull/3528) | 2026-10-27 |
+
 ## Automattic/mongoose · 2 merged
 
 | Pull request | Merged (UTC) |
@@ -271,13 +279,6 @@ Updated: 2026-12-23. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 |---|---|
 | [#199 — docs: fix dead Foundry, docs.rs, execution-apis and ethers-rs links](https://github.com/alloy-rs/docs/pull/199) | 2026-12-16 |
 | [#200 — docs: remove duplicated word in static vs dynamic ABI guide](https://github.com/alloy-rs/docs/pull/200) | 2026-12-16 |
-
-## apache/iceberg-rust · 2 merged
-
-| Pull request | Merged (UTC) |
-|---|---|
-| [#3553 — chore(release): check crate LICENSE/NOTICE files in verify_rc.sh](https://github.com/apache/iceberg-rust/pull/3553) | 2026-10-27 |
-| [#3528 — chore(dev): fold the crate LICENSE/NOTICE check into licenses.py](https://github.com/apache/iceberg-rust/pull/3528) | 2026-10-27 |
 
 ## biomejs/biome · 2 merged
 
