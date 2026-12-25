@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**261 merged pull requests across 89 upstream repositories.**
+**262 merged pull requests across 90 upstream repositories.**
 
-Updated: 2026-12-24. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-25. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -465,6 +465,12 @@ Updated: 2026-12-24. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#2545 — docs: fix typo in release process and comments](https://github.com/joke2k/faker/pull/2545) | 2026-11-20 |
+
+## livekit/client-sdk-flutter · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1384 — Keep applying subscriber ICE candidates after a resume](https://github.com/livekit/client-sdk-flutter/pull/1384) | 2026-12-25 |
 
 ## markedjs/marked · 1 merged
 

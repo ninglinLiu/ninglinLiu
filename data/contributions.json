@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-24",
+  "updated_at": "2026-12-25",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "livekit/client-sdk-flutter",
+      "number": 1384,
+      "title": "Keep applying subscriber ICE candidates after a resume",
+      "url": "https://github.com/livekit/client-sdk-flutter/pull/1384",
+      "merged_at": "2026-12-25T01:53:12Z"
+    },
     {
       "repository": "apache/iceberg-rust",
       "number": 3530,
