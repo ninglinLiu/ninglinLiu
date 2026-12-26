@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**262 merged pull requests across 90 upstream repositories.**
+**263 merged pull requests across 91 upstream repositories.**
 
-Updated: 2026-12-25. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-26. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -633,6 +633,12 @@ Updated: 2026-12-25. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#3267 — docs: remove duplicated word in include test fixture](https://github.com/rust-lang/mdBook/pull/3267) | 2026-11-14 |
+
+## sequelize/sequelize · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#18624 — docs: fix typos in comments and typings](https://github.com/sequelize/sequelize/pull/18624) | 2026-12-25 |
 
 ## sinonjs/sinon · 1 merged
 

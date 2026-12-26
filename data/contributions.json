@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-26",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "sequelize/sequelize",
+      "number": 18624,
+      "title": "docs: fix typos in comments and typings",
+      "url": "https://github.com/sequelize/sequelize/pull/18624",
+      "merged_at": "2026-12-25T20:57:39Z"
+    },
     {
       "repository": "livekit/client-sdk-flutter",
       "number": 1384,
