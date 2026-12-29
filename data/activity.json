@@ -1,15 +1,10 @@
 {
-  "updated_at": "2026-12-28",
+  "updated_at": "2026-12-29",
   "calendar_source": [
     "https://api.github.com/graphql",
     "https://github.com/ninglinLiu?tab=overview"
   ],
   "calendar": [
-    {
-      "date": "2025-12-29",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2025-12-30",
       "level": 1,
@@ -1827,6 +1822,11 @@
     },
     {
       "date": "2026-12-28",
+      "level": 1,
+      "count": 1
+    },
+    {
+      "date": "2026-12-29",
       "level": 0,
       "count": 0
     }
@@ -2603,9 +2603,29 @@
       "archived": false,
       "languages": [
         {
+          "name": "Python",
+          "color": "#3572A5",
+          "bytes": 395063
+        },
+        {
+          "name": "Jupyter Notebook",
+          "color": "#DA5B0B",
+          "bytes": 39509
+        },
+        {
+          "name": "Shell",
+          "color": "#89e051",
+          "bytes": 25676
+        },
+        {
           "name": "JavaScript",
           "color": "#f1e05a",
           "bytes": 18737
+        },
+        {
+          "name": "TeX",
+          "color": "#3D6117",
+          "bytes": 15100
         },
         {
           "name": "Rust",
@@ -2613,19 +2633,9 @@
           "bytes": 13699
         },
         {
-          "name": "Shell",
-          "color": "#89e051",
-          "bytes": 6681
-        },
-        {
           "name": "Solidity",
           "color": "#AA6746",
           "bytes": 3557
-        },
-        {
-          "name": "Python",
-          "color": "#3572A5",
-          "bytes": 3425
         },
         {
           "name": "PowerShell",
@@ -2715,7 +2725,7 @@
     },
     {
       "name": "Jupyter Notebook",
-      "bytes": 3863596,
+      "bytes": 3903105,
       "color": "#DA5B0B"
     },
     {
@@ -2725,7 +2735,7 @@
     },
     {
       "name": "Python",
-      "bytes": 1920260,
+      "bytes": 2311898,
       "color": "#3572A5"
     },
     {
@@ -2734,14 +2744,14 @@
       "color": "#663399"
     },
     {
+      "name": "Shell",
+      "bytes": 75778,
+      "color": "#89e051"
+    },
+    {
       "name": "PLpgSQL",
       "bytes": 61872,
       "color": "#336790"
-    },
-    {
-      "name": "Shell",
-      "bytes": 56783,
-      "color": "#89e051"
     },
     {
       "name": "PowerShell",
@@ -2767,6 +2777,11 @@
       "name": "Go",
       "bytes": 27864,
       "color": "#00ADD8"
+    },
+    {
+      "name": "TeX",
+      "bytes": 15100,
+      "color": "#3D6117"
     },
     {
       "name": "Batchfile",
