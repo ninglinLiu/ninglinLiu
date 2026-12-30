@@ -1,7 +1,21 @@
 {
-  "updated_at": "2026-12-29",
+  "updated_at": "2026-12-30",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "fb55/css-select",
+      "number": 1949,
+      "title": "docs: fix 'non-existant' typo in test comments",
+      "url": "https://github.com/fb55/css-select/pull/1949",
+      "merged_at": "2026-12-29T16:19:21Z"
+    },
+    {
+      "repository": "cheeriojs/cheerio-select",
+      "number": 1277,
+      "title": "docs: fix 'non-existant' typo in test comments",
+      "url": "https://github.com/cheeriojs/cheerio-select/pull/1277",
+      "merged_at": "2026-12-29T16:19:21Z"
+    },
     {
       "repository": "sequelize/sequelize",
       "number": 18624,

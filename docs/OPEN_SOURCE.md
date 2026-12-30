@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**263 merged pull requests across 91 upstream repositories.**
+**265 merged pull requests across 93 upstream repositories.**
 
-Updated: 2026-12-29. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-30. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -388,6 +388,12 @@ Updated: 2026-12-29. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 |---|---|
 | [#12394 — docs: remove duplicated word in doughnut spacing JSDoc](https://github.com/chartjs/Chart.js/pull/12394) | 2026-11-22 |
 
+## cheeriojs/cheerio-select · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1277 — docs: fix 'non-existant' typo in test comments](https://github.com/cheeriojs/cheerio-select/pull/1277) | 2026-12-29 |
+
 ## containerd/containerd · 1 merged
 
 | Pull request | Merged (UTC) |
@@ -423,6 +429,12 @@ Updated: 2026-12-29. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#716 — test: fix typo in external test runner messages](https://github.com/express-rate-limit/express-rate-limit/pull/716) | 2026-11-20 |
+
+## fb55/css-select · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1949 — docs: fix 'non-existant' typo in test comments](https://github.com/fb55/css-select/pull/1949) | 2026-12-29 |
 
 ## gabime/spdlog · 1 merged
 
