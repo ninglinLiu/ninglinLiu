@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-30",
+  "updated_at": "2026-12-31",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "livekit/client-sdk-flutter",
+      "number": 1386,
+      "title": "Keep the dependency descriptor on a one-byte extension id",
+      "url": "https://github.com/livekit/client-sdk-flutter/pull/1386",
+      "merged_at": "2026-12-31T01:50:14Z"
+    },
     {
       "repository": "fb55/css-select",
       "number": 1949,

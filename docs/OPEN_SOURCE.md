@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**265 merged pull requests across 93 upstream repositories.**
+**266 merged pull requests across 93 upstream repositories.**
 
-Updated: 2026-12-30. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2026-12-31. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -308,6 +308,13 @@ Updated: 2026-12-30. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | [#15486 — TST: fix typo in test name (overriden → overridden)](https://github.com/ipython/ipython/pull/15486) | 2026-11-20 |
 | [#15479 — docs: typo, remove duplicated word in displayhook](https://github.com/ipython/ipython/pull/15479) | 2026-11-17 |
 
+## livekit/client-sdk-flutter · 2 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1386 — Keep the dependency descriptor on a one-byte extension id](https://github.com/livekit/client-sdk-flutter/pull/1386) | 2026-12-31 |
+| [#1384 — Keep applying subscriber ICE candidates after a resume](https://github.com/livekit/client-sdk-flutter/pull/1384) | 2026-12-25 |
+
 ## preactjs/preact · 2 merged
 
 | Pull request | Merged (UTC) |
@@ -477,12 +484,6 @@ Updated: 2026-12-30. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 | Pull request | Merged (UTC) |
 |---|---|
 | [#2545 — docs: fix typo in release process and comments](https://github.com/joke2k/faker/pull/2545) | 2026-11-20 |
-
-## livekit/client-sdk-flutter · 1 merged
-
-| Pull request | Merged (UTC) |
-|---|---|
-| [#1384 — Keep applying subscriber ICE candidates after a resume](https://github.com/livekit/client-sdk-flutter/pull/1384) | 2026-12-25 |
 
 ## markedjs/marked · 1 merged
 
