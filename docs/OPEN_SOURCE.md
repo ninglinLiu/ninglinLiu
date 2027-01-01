@@ -1,8 +1,8 @@
 # Open-source contributions
 
-**266 merged pull requests across 93 upstream repositories.**
+**267 merged pull requests across 94 upstream repositories.**
 
-Updated: 2026-12-31. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
+Updated: 2027-01-01. Scope: PRs authored by `ninglinLiu`, merged upstream, excluding repositories owned by `ninglinLiu`. Features, fixes, tests, refactoring and documentation are all included.
 
 [Back to profile](../README.md) · [Live GitHub search](https://github.com/search?q=is%3Apr+author%3AninglinLiu+is%3Amerged+-user%3AninglinLiu&type=pullrequests)
 
@@ -328,6 +328,12 @@ Updated: 2026-12-31. Scope: PRs authored by `ninglinLiu`, merged upstream, exclu
 |---|---|
 | [#10230 — Use the `result.usage` property in the `ModelResponse.usage` docstring](https://github.com/pydantic/pydantic-ai/pull/10230) | 2026-10-15 |
 | [#10171 — Use the `result.usage` property in the `SystemReminders` docs](https://github.com/pydantic/pydantic-ai/pull/10171) | 2026-10-13 |
+
+## AI4Finance-Foundation/FinRL · 1 merged
+
+| Pull request | Merged (UTC) |
+|---|---|
+| [#1485 — docs: typo initalize/inital in comments and tutorials](https://github.com/AI4Finance-Foundation/FinRL/pull/1485) | 2027-01-01 |
 
 ## BerriAI/litellm · 1 merged
 

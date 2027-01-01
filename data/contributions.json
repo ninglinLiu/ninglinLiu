@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-31",
+  "updated_at": "2027-01-01",
   "query": "is:pr author:ninglinLiu is:merged -user:ninglinLiu",
   "contributions": [
+    {
+      "repository": "AI4Finance-Foundation/FinRL",
+      "number": 1485,
+      "title": "docs: typo initalize/inital in comments and tutorials",
+      "url": "https://github.com/AI4Finance-Foundation/FinRL/pull/1485",
+      "merged_at": "2027-01-01T07:04:56Z"
+    },
     {
       "repository": "livekit/client-sdk-flutter",
       "number": 1386,
