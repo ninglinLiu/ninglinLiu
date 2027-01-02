@@ -1,15 +1,10 @@
 {
-  "updated_at": "2027-01-01",
+  "updated_at": "2027-01-02",
   "calendar_source": [
     "https://api.github.com/graphql",
     "https://github.com/ninglinLiu?tab=overview"
   ],
   "calendar": [
-    {
-      "date": "2026-01-02",
-      "level": 0,
-      "count": 0
-    },
     {
       "date": "2026-01-03",
       "level": 0,
@@ -1578,7 +1573,7 @@
     {
       "date": "2026-11-12",
       "level": 2,
-      "count": 31
+      "count": 30
     },
     {
       "date": "2026-11-13",
@@ -1829,6 +1824,11 @@
       "date": "2027-01-01",
       "level": 0,
       "count": 0
+    },
+    {
+      "date": "2027-01-02",
+      "level": 1,
+      "count": 4
     }
   ],
   "language_scope": "GitHub language bytes in owned, public, non-fork repositories, including archived repositories.",
